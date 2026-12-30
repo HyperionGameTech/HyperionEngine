@@ -10,6 +10,9 @@
   <img width="700" src="Documentation/Images/terrain-glimmer.jpg">
 </div>
 
+> [!IMPORTANT]  
+> As of November 2026, I am no longer actively developing or maintaining the project.
+
 ## About
 
 Hyperion is a full-featured modular game engine built from the ground up in C++ and C#, with a focus on high-fidelity atmospheric environments and scalable worlds, without requiring high-end hardware.
